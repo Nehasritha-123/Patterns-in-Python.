@@ -1,0 +1,12 @@
+# Take input
+print("Floyd's Pyramid Pattern of Numbers():")
+num = 0
+n = int(input(" Please Enter the Total number of rows:"))
+# outer loop to handle number of rows
+for i in range(n):
+    #inner loop to handle number of columns
+    for j in range (i+1):
+        #display result
+        num = num+1
+        print(num , end=" ")
+    print()
